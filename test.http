@@ -1,0 +1,11 @@
+POST http://localhost:8080/api/pricing/calculate
+Content-Type: application/json
+
+{
+  "basePrice": 100,
+  "totalSeats": 100,
+  "seatsRemaining": 20,
+  "bookingsLastHour": 5,
+  "bookingsLast24Hours": 40,
+  "hoursUntilDeparture": 12
+}
